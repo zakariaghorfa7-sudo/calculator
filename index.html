@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاسبة معدل البكالوريا - نهضة تلاميذ الجزائر</title>
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #fafafa;
+        }
+        .fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Custom scrollbar for clean visual experience */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #16a34a;
+            border-radius: 10px;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Cairo, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-y-0{top:0px;bottom:0px}.left-0{left:0px}.top-0{top:0px}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-10{margin-bottom:2.5rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mr-3{margin-right:0.75rem}.mt-3{margin-top:0.75rem}.mt-8{margin-top:2rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.min-h-screen{min-height:100vh}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-full{width:100%}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-md{max-width:28rem}.flex-grow{flex-grow:1}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.appearance-none{-webkit-appearance:none;appearance:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-brand-100{--tw-border-opacity:1;border-color:rgb(220 252 231 / var(--tw-border-opacity, 1))}.border-brand-100\/50{border-color:rgb(220 252 231 / 0.5)}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-brand-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-brand-50{--tw-bg-opacity:1;background-color:rgb(240 253 244 / var(--tw-bg-opacity, 1))}.bg-brand-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.fill-current{fill:currentColor}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:0.5rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-brand-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-brand-700{--tw-text-opacity:1;color:rgb(21 128 61 / var(--tw-text-opacity, 1))}.text-brand-800{--tw-text-opacity:1;color:rgb(22 101 52 / var(--tw-text-opacity, 1))}.text-brand-900{--tw-text-opacity:1;color:rgb(20 83 45 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.accent-brand-600{accent-color:#16a34a}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-brand-600\/20{--tw-shadow-color:rgb(22 163 74 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-gray-100\/40{--tw-shadow-color:rgb(243 244 246 / 0.4);--tw-shadow:var(--tw-shadow-colored)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.selection\:bg-brand-200 *::selection{--tw-bg-opacity:1;background-color:rgb(187 247 208 / var(--tw-bg-opacity, 1))}.selection\:bg-brand-200::selection{--tw-bg-opacity:1;background-color:rgb(187 247 208 / var(--tw-bg-opacity, 1))}.hover\:border-gray-300:hover{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.hover\:bg-brand-100:hover{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.hover\:bg-brand-700:hover{--tw-bg-opacity:1;background-color:rgb(21 128 61 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-100\/70:hover{background-color:rgb(243 244 246 / 0.7)}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:text-brand-800:hover{--tw-text-opacity:1;color:rgb(22 101 52 / var(--tw-text-opacity, 1))}.focus\:border-brand-600:focus{--tw-border-opacity:1;border-color:rgb(22 163 74 / var(--tw-border-opacity, 1))}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-brand-600:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(22 163 74 / var(--tw-ring-opacity, 1))}.active\:scale-\[0\.98\]:active{--tw-scale-x:0.98;--tw-scale-y:0.98;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:scale-\[0\.99\]:active{--tw-scale-x:0.99;--tw-scale-y:0.99;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:p-8{padding:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}</style></head>
+<body class="text-gray-800 min-h-screen flex flex-col justify-between selection:bg-brand-200">
+
+    <!-- Header Section -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="bg-brand-600 text-white p-2.5 rounded-2xl shadow-md shadow-brand-600/20">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="text-xl font-extrabold text-brand-900 tracking-tight">نهضة تلاميذ الجزائر</h1>
+                    <p class="text-xs text-gray-500 font-medium">المنصة التعليمية الشاملة والموثوقة</p>
+                </div>
+            </div>
+            
+            <div class="flex items-center gap-2">
+                <a href="https://facebook.com/groups/1502194217056712/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold text-brand-700 bg-brand-50 hover:bg-brand-100 rounded-xl transition-all border border-brand-100">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"></path></svg>
+                    مجموعتنا على فيسبوك
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-4xl mx-auto w-full px-4 py-8 flex-grow">
+        
+        <!-- Hero intro element -->
+        <div class="text-center mb-10">
+            <span class="bg-brand-100 text-brand-800 text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">الحساب الرسمي للمعدلات</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900 mt-3 mb-2">حاسبة معدل شهادة البكالوريا الجزائرية</h2>
+            <p class="text-sm text-gray-500 max-w-md mx-auto leading-relaxed">احسب معدلك بدقة وسهولة متناهية وفقاً لآخر المعاملات الرسمية الصادرة عن وزارة التربية الوطنية.</p>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-gray-100 shadow-xl shadow-gray-100/40 p-6 sm:p-8 space-y-8">
+            
+            <!-- Step 1: Select Track -->
+            <div>
+                <label for="trackSelect" class="block text-sm font-bold text-gray-700 mb-3">اختر الشعبة الدراسية التابع لها:</label>
+                <div class="relative">
+                    <select id="trackSelect" class="w-full bg-gray-50 border-2 border-gray-100 text-gray-800 font-semibold px-4 py-3.5 rounded-2xl appearance-none focus:outline-none focus:border-brand-600 focus:bg-white transition-all cursor-pointer text-base shadow-sm">
+                        <option value="" disabled="" selected="">--- اضغط هنا لاختيار الشعبة ---</option>
+                        <option value="sci">شعبة علوم تجريبية</option>
+                        <option value="math">شعبة رياضيات</option>
+                        <option value="tech">شعبة تقني رياضي</option>
+                        <option value="eco">شعبة تسيير واقتصاد</option>
+                        <option value="let">شعبة آداب وفلسفة</option>
+                        <option value="lang">شعبة لغات أجنبية</option>
+                    </select>
+                    <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center px-4 text-gray-500">
+                        <svg class="fill-current h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"></path></svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 2: Advanced configurations (Options) -->
+            <div id="optionsWrapper" class="hidden border-t border-b border-gray-100 py-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="relative flex items-start p-3 bg-gray-50 hover:bg-gray-100/70 rounded-2xl cursor-pointer transition-all select-none">
+                    <div class="flex items-center h-5">
+                        <input id="chkAmazigh" type="checkbox" class="h-5 w-5 text-brand-600 focus:ring-brand-600 border-gray-300 rounded-lg transition-all cursor-pointer accent-brand-600">
+                    </div>
+                    <div class="margin-right mr-3 text-sm">
+                        <span class="font-bold text-gray-800 block">إضافة مادة اللغة الأمازيغية</span>
+                        <span class="text-xs text-gray-400 font-medium">سيتم احتساب مادة الأمازيغية بمعامل رسمي مقداره 2</span>
+                    </div>
+                </label>
+
+                <label class="relative flex items-start p-3 bg-gray-50 hover:bg-gray-100/70 rounded-2xl cursor-pointer transition-all select-none">
+                    <div class="flex items-center h-5">
+                        <input id="chkSports" type="checkbox" class="h-5 w-5 text-brand-600 focus:ring-brand-600 border-gray-300 rounded-lg transition-all cursor-pointer accent-brand-600">
+                    </div>
+                    <div class="margin-right mr-3 text-sm">
+                        <span class="font-bold text-gray-800 block">إعفاء من مادة التربية البدنية (الرياضة)</span>
+                        <span class="text-xs text-gray-400 font-medium">عند التفعيل، لن يتم إدراج نقطة ومعامل الرياضة في المجموع</span>
+                    </div>
+                </label>
+            </div>
+
+            <!-- Step 3: Dynamic Subject Input Grid -->
+            <div id="subjectsSection" class="hidden space-y-4">
+                <div class="flex items-center justify-between border-b border-gray-100 pb-2">
+                    <h3 class="text-sm font-bold text-gray-900">أدخل علامات المواد (من 0 إلى 20):</h3>
+                    <span class="text-xs font-semibold px-2 py-1 bg-brand-50 text-brand-700 rounded-lg" id="coeffTotalBadge">إجمالي المعاملات: --</span>
+                </div>
+                
+                <!-- This grid container will be populated via JS -->
+                <div id="subjectsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+
+                <!-- Calculate CTA Button -->
+                <div class="pt-4">
+                    <button id="btnCalculate" type="button" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold text-lg py-4 px-6 rounded-2xl shadow-xl shadow-brand-600/20 active:scale-[0.99] transform transition-all flex items-center justify-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 11h.01M12 7h.01M9 11h.01M12 14h.01M15 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 002-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                        احسب المعدل الآن
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 4: Result Display Section -->
+            <div id="resultCard" class="hidden fade-in p-6 rounded-2xl border transition-all text-center space-y-3">
+                <p class="text-xs font-bold uppercase tracking-wider text-gray-500">النتيجة النهائية المحصل عليها</p>
+                <div id="resultValue" class="text-4xl sm:text-5xl font-black">00.00</div>
+                <div id="resultStatus" class="text-xl font-bold"></div>
+                <div id="resultBadge" class="text-sm font-semibold inline-block px-4 py-1.5 rounded-full"></div>
+            </div>
+
+        </div>
+
+        <!-- System Utilities Panel -->
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <button id="btnDownload" class="bg-white border border-gray-200 hover:border-gray-300 shadow-sm p-4 rounded-2xl flex items-center justify-center gap-3 font-bold text-sm text-gray-700 transition-all hover:bg-gray-50 active:scale-[0.98]">
+                <div class="p-2 bg-blue-50 text-blue-600 rounded-xl">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                    </svg>
+                </div>
+                تنزيل الموقع كاملاً (نسخة أوفلاين)
+            </button>
+
+            <button id="btnShare" class="bg-white border border-gray-200 hover:border-gray-300 shadow-sm p-4 rounded-2xl flex items-center justify-center gap-3 font-bold text-sm text-gray-700 transition-all hover:bg-gray-50 active:scale-[0.98]">
+                <div class="p-2 bg-amber-50 text-amber-600 rounded-xl">
+                    <svg xmlns="http://www.w3.org/2000/xl" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 10.742l4.632-2.316a3 3 0 11.422 1.952l-4.632 2.316a3 3 0 11-.422-1.952z"></path>
+                    </svg>
+                </div>
+                مشاركة رابط الموقع مع زملائك
+            </button>
+        </div>
+
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="bg-white border-t border-gray-100 py-6 text-center text-xs text-gray-400 font-medium space-y-3">
+        <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+                © 2026 <span class="text-brand-700 font-bold">نهضة تلاميذ الجزائر</span>. جميع الحقوق محفوظة.
+            </div>
+            <div class="flex items-center gap-2">
+                <span>تطوير وتصميم المحترف:</span>
+                <a href="https://www.facebook.com/zaki2007go.x" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-bold text-brand-600 hover:text-brand-800 bg-brand-50 hover:bg-brand-100 px-3 py-1.5 rounded-xl transition-all border border-brand-100/50">
+                    <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"></path></svg>
+                    Zakaria Ghorfa
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Frontend Core Application JavaScript Logic -->
+    <script>
+        // Official Database Matrix for BAC Modules & Coefficients
+        const tracksData = {
+            sci: {
+                name: "شعبة علوم تجريبية",
+                subjects: [
+                    { id: "math", name: "الرياضيات", coeff: 5 },
+                    { id: "sci", name: "علوم الطبيعة والحياة", coeff: 6 },
+                    { id: "phys", name: "العلوم الفيزيائية", coeff: 5 },
+                    { id: "ar", name: "اللغة العربية وآدابها", coeff: 3 },
+                    { id: "phil", name: "الفلسفة", coeff: 2 },
+                    { id: "fr", name: "اللغة الفرنسية", coeff: 2 },
+                    { id: "en", name: "اللغة الإنجليزية", coeff: 2 },
+                    { id: "hist_geo", name: "التاريخ والجغرافيا", coeff: 2 },
+                    { id: "islamic", name: "العلوم الإسلامية", coeff: 2 },
+                    { id: "sport", name: "التربية البدنية والرياضية", coeff: 1, isSport: true }
+                ]
+            },
+            math: {
+                name: "شعبة رياضيات",
+                subjects: [
+                    { id: "math", name: "الرياضيات", coeff: 7 },
+                    { id: "phys", name: "العلوم الفيزيائية", coeff: 6 },
+                    { id: "sci", name: "علوم الطبيعة والحياة", coeff: 2 },
+                    { id: "ar", name: "اللغة العربية وآدابها", coeff: 3 },
+                    { id: "phil", name: "الفلسفة", coeff: 2 },
+                    { id: "fr", name: "اللغة الفرنسية", coeff: 2 },
+                    { id: "en", name: "اللغة الإنجليزية", coeff: 2 },
+                    { id: "hist_geo", name: "التاريخ والجغرافيا", coeff: 2 },
+                    { id: "islamic", name: "العلوم الإسلامية", coeff: 2 },
+                    { id: "sport", name: "التربية البدنية والرياضية", coeff: 1, isSport: true }
+                ]
+            },
+            tech: {
+                name: "شعبة تقني رياضي",
+                subjects: [
+                    { id: "math", name: "الرياضيات", coeff: 6 },
+                    { id: "phys", name: "العلوم الفيزيائية", coeff: 6 },
+                    { id: "tech", name: "التكنولوجيا (المادة التقنية)", coeff: 7 },
+                    { id: "ar", name: "اللغة العربية وآدابها", coeff: 2 },
+                    { id: "phil", name: "الفلسفة", coeff: 2 },
+                    { id: "fr", name: "اللغة الفرنسية", coeff: 2 },
+                    { id: "en", name: "اللغة الإنجليزية", coeff: 2 },
+                    { id: "hist_geo", name: "التاريخ والجغرافيا", coeff: 2 },
+                    { id: "islamic", name: "العلوم الإسلامية", coeff: 2 },
+                    { id: "sport", name: "التربية البدنية والرياضية", coeff: 1, isSport: true }
+                ]
+            },
+            eco: {
+                name: "شعبة تسيير واقتصاد",
+                subjects: [
+                    { id: "accounting", name: "التسيير المحاسبي والمالي", coeff: 6 },
+                    { id: "eco_mng", name: "الاقتصاد والمناجمنت", coeff: 5 },
+                    { id: "law", name: "القانون", coeff: 2 },
+                    { id: "math", name: "الرياضيات", coeff: 5 },
+                    { id: "hist_geo", name: "التاريخ والجغرافيا", coeff: 4 },
+                    { id: "ar", name: "اللغة العربية وآدابها", coeff: 3 },
+                    { id: "fr", name: "اللغة الفرنسية", coeff: 2 },
+                    { id: "en", name: "اللغة الإنجليزية", coeff: 2 },
+                    { id: "islamic", name: "العلوم الإسلامية", coeff: 2 },
+                    { id: "sport", name: "التربية البدنية والرياضية", coeff: 1, isSport: true }
+                ]
+            },
+            let: {
+                name: "شعبة آداب وفلسفة",
+                subjects: [
+                    { id: "phil", name: "الفلسفة", coeff: 6 },
+                    { id: "ar", name: "اللغة العربية وآدابها", coeff: 6 },
+                    { id: "hist_geo", name: "التاريخ والجغرافيا", coeff: 4 },
+                    { id: "fr", name: "اللغة الفرنسية", coeff: 3 },
+                    { id: "en", name: "اللغة الإنجليزية", coeff: 3 },
+                    { id: "islamic", name: "العلوم الإسلامية (الشريعة)", coeff: 2 },
+                    { id: "math", name: "الرياضيات", coeff: 2 },
+                    { id: "sport", name: "التربية البدنية والرياضية", coeff: 1, isSport: true }
+                ]
+            },
+            lang: {
+                name: "شعبة لغات أجنبية",
+                subjects: [
+                    { id: "lang3", name: "اللغة الأجنبية الثالثة", coeff: 5 },
+                    { id: "ar", name: "اللغة العربية وآدابها", coeff: 5 },
+                    { id: "fr", name: "اللغة الفرنسية", coeff: 4 },
+                    { id: "en", name: "اللغة الإنجليزية", coeff: 4 },
+                    { id: "hist_geo", name: "التاريخ والجغرافيا", coeff: 2 },
+                    { id: "phil", name: "الفلسفة", coeff: 2 },
+                    { id: "math", name: "الرياضيات", coeff: 2 },
+                    { id: "islamic", name: "العلوم الإسلامية (الشريعة)", coeff: 2 },
+                    { id: "sport", name: "التربية البدنية والرياضية", coeff: 1, isSport: true }
+                ]
+            }
+        };
+
+        // DOM Element Registries
+        const trackSelect = document.getElementById('trackSelect');
+        const optionsWrapper = document.getElementById('optionsWrapper');
+        const subjectsSection = document.getElementById('subjectsSection');
+        const subjectsGrid = document.getElementById('subjectsGrid');
+        const coeffTotalBadge = document.getElementById('coeffTotalBadge');
+        const btnCalculate = document.getElementById('btnCalculate');
+        const resultCard = document.getElementById('resultCard');
+        const resultValue = document.getElementById('resultValue');
+        const resultStatus = document.getElementById('resultStatus');
+        const resultBadge = document.getElementById('resultBadge');
+        const chkAmazigh = document.getElementById('chkAmazigh');
+        const chkSports = document.getElementById('chkSports');
+
+        // State Machine Object
+        let currentTrackId = '';
+
+        // Handle Change Event for Branch Selection
+        trackSelect.addEventListener('change', (e) => {
+            currentTrackId = e.target.value;
+            if (currentTrackId && tracksData[currentTrackId]) {
+                optionsWrapper.classList.remove('hidden');
+                subjectsSection.classList.remove('hidden');
+                renderSubjects();
+                resultCard.classList.add('hidden'); // Hide any previous metrics
+            }
+        });
+
+        // Event Listeners for Dynamic modifiers
+        chkAmazigh.addEventListener('change', renderSubjects);
+        chkSports.addEventListener('change', renderSubjects);
+
+        // Core UI Renderer for Grid Fields
+        function renderSubjects() {
+            if (!currentTrackId || !tracksData[currentTrackId]) return;
+
+            const currentTrack = tracksData[currentTrackId];
+            subjectsGrid.innerHTML = '';
+            let calculatedCoeffSum = 0;
+
+            // Generate deep copy/clone of default dataset arrays
+            let renderList = [...currentTrack.subjects];
+
+            // Filter out Physical Education if dynamic exemption flag is checked
+            if (chkSports.checked) {
+                renderList = renderList.filter(sub => !sub.isSport);
+            }
+
+            // Append standard optional native language block if chosen
+            if (chkAmazigh.checked) {
+                renderList.push({ id: "amazigh", name: "اللغة الأمازيغية", coeff: 2, isOptional: true });
+            }
+
+            // Loop and compile UI cards
+            renderList.forEach(subject => {
+                calculatedCoeffSum += subject.coeff;
+
+                const card = document.createElement('div');
+                card.className = "bg-gray-50 border border-gray-100 rounded-2xl p-4 flex flex-col justify-between hover:bg-white hover:border-brand-200 hover:shadow-md hover:shadow-brand-100/30 transition-all";
+                
+                card.innerHTML = `
+                    <div class="flex items-center justify-between mb-2">
+                        <label for="input_${subject.id}" class="text-sm font-bold text-gray-800">${subject.name}</label>
+                        <span class="text-xs font-semibold px-2 py-0.5 bg-brand-100 text-brand-800 rounded-md">المعامل: ${subject.coeff}</span>
+                    </div>
+                    <div class="relative">
+                        <input 
+                            type="number" 
+                            id="input_${subject.id}" 
+                            data-coeff="${subject.coeff}"
+                            placeholder="00.00" 
+                            step="0.01" 
+                            min="0" 
+                            max="20" 
+                            class="subject-input w-full bg-white border border-gray-200 text-gray-900 px-4 py-2.5 rounded-xl text-left font-semibold focus:outline-none focus:border-brand-600 focus:ring-1 focus:ring-brand-600 transition-all"
+                        >
+                        <span class="absolute inset-y-0 right-0 flex items-center pl-3 pr-3 text-xs text-gray-400 font-bold bg-gray-100/80 border-r border-gray-200 rounded-l-xl pointer-events-none">20 /</span>
+                    </div>
+                `;
+                subjectsGrid.appendChild(card);
+            });
+
+            // Refresh Dynamic badge counters
+            coeffTotalBadge.textContent = `إجمالي المعاملات: ${calculatedCoeffSum}`;
+
+            // Attach inline validator logic natively
+            const inputs = document.querySelectorAll('.subject-input');
+            inputs.forEach(input => {
+                input.addEventListener('input', (e) => {
+                    let val = parseFloat(e.target.value);
+                    if (val > 20) e.target.value = 20;
+                    if (val < 0) e.target.value = 0;
+                });
+            });
+        }
+
+        // Logic Processor engine for BAC Score Computing
+        btnCalculate.addEventListener('click', () => {
+            const inputs = document.querySelectorAll('.subject-input');
+            let totalWeightedScore = 0;
+            let totalCoefficients = 0;
+            let missingFields = false;
+
+            inputs.forEach(input => {
+                const rawVal = input.value.trim();
+                const coeff = parseFloat(input.getAttribute('data-coeff'));
+
+                if (rawVal === '') {
+                    missingFields = true;
+                    input.classList.add('border-red-500', 'bg-red-50');
+                } else {
+                    input.classList.remove('border-red-500', 'bg-red-50');
+                    const mark = parseFloat(rawVal);
+                    totalWeightedScore += (mark * coeff);
+                    totalCoefficients += coeff;
+                }
+            });
+
+            if (missingFields) {
+                alert('الرجاء إدخال جميع النقاط الخاصة بالمواد لمتابعة الحساب.');
+                return;
+            }
+
+            // Execute Division & Generate Final Metrics
+            const finalAverage = totalWeightedScore / totalCoefficients;
+            displayFinalAnalytics(finalAverage);
+        });
+
+        // Analytic Presentation Renderer
+        function displayFinalAnalytics(avg) {
+            const formattedAvg = avg.toFixed(2);
+            resultValue.textContent = formattedAvg;
+            
+            resultCard.className = "p-6 rounded-2xl border transition-all text-center space-y-3 fade-in";
+
+            if (avg >= 10) {
+                // Success Configuration Palette (Modern Green Tone)
+                resultCard.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-900');
+                resultValue.className = "text-5xl font-black text-emerald-700 tracking-tight";
+                resultStatus.textContent = "مبارك النجاح! 🎓";
+                resultBadge.className = "text-xs font-bold bg-emerald-600 text-white px-4 py-1 rounded-full";
+                resultBadge.textContent = getAppreciation(avg);
+            } else {
+                // Failure Configuration Palette (Modern Soft Crimson Tone)
+                resultCard.classList.add('bg-rose-50', 'border-rose-200', 'text-rose-900');
+                resultValue.className = "text-5xl font-black text-rose-600 tracking-tight";
+                resultStatus.textContent = "حظ أوفر في المرة القادمة";
+                resultBadge.className = "text-xs font-bold bg-rose-600 text-white px-4 py-1 rounded-full";
+                resultBadge.textContent = "راسب";
+            }
+
+            resultCard.classList.remove('hidden');
+            resultCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        // Algerian Educational Appraisal Grading Rules Lookups
+        function getAppreciation(avg) {
+            if (avg >= 18) return "تقدير: ممتاز (فخر المنصة)";
+            if (avg >= 16) return "تقدير: جيد جداً";
+            if (avg >= 14) return "تقدير: جيد";
+            if (avg >= 12) return "تقدير: قريب من الجيد";
+            return "تقدير: مقبول";
+        }
+
+        // Utility: Native Downloader System for Offline Access
+        document.getElementById('btnDownload').addEventListener('click', () => {
+            const documentContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+            const blob = new Blob([documentContent], { type: 'text/html;charset=utf-8' });
+            const temporaryAnchor = document.createElement('a');
+            temporaryAnchor.href = URL.createObjectURL(blob);
+            temporaryAnchor.download = 'حاسبة_معدل_البكالوريا_نهضة_تلاميذ_الجزائر.html';
+            document.body.appendChild(temporaryAnchor);
+            temporaryAnchor.click();
+            document.body.removeChild(temporaryAnchor);
+        });
+
+        // Utility: Share System
+        document.getElementById('btnShare').addEventListener('click', () => {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'نهضة تلاميذ الجزائر - حاسبة البكالوريا',
+                    text: 'احسب معدلك التقديري في شهادة البكالوريا الجزائرية بكل دقة عبر هذا الموقع الاحترافي المتجاوب.',
+                    url: window.location.href
+                }).catch(console.error);
+            } else {
+                // Fallback implementation logic for standard desktop browsers
+                navigator.clipboard.writeText(window.location.href);
+                alert('تم نسخ رابط منصة حاسبة معدل البكالوريا بنجاح ومستعد للمشاركة!');
+            }
+        });
+    </script>
+
+</body></html>
